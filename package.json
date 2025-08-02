@@ -1,0 +1,14 @@
+
+{
+  "name": "simpsonswatch",
+  "version": "1.0.0",
+  "description": "Simpsons live Stremio addon",
+  "main": "api/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.2.0"
+  }
+}
